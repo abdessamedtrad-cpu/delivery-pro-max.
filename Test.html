@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Pro Max</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- الشريط العلوي -->
+        <header class="top-bar">
+            <h1 class="logo">Delivery Pro Max</h1>
+            <div class="user-profile">
+                <span class="user-name">Bonjour, Abdessamed</span>
+                <span class="user-location">23000 Rue des frères Meddour, Annaba</span>
+            </div>
+        </header>
+
+        <!-- شبكة الخدمات الثلاث -->
+        <section class="services-grid">
+            <div class="service-card" data-service="plats">
+                <img src="plats-icon.png" alt="Plats">
+                <h3>Plats</h3>
+                <p>Restaurants partenaires, Livraison rapide.</p>
+            </div>
+            <div class="service-card" data-service="supermarche">
+                <img src="supermarche-icon.png" alt="Supermarché">
+                <h3>Supermarché</h3>
+                <p>Provisions et produits frais à domicile.</p>
+            </div>
+            <div class="service-card" data-service="colis">
+                <img src="colis-icon.png" alt="Colis express">
+                <h3>Colis express</h3>
+                <p>Envoyez et recevez des paquets.</p>
+            </div>
+        </section>
+
+        <!-- مساحة الخريطة -->
+        <section class="map-section">
+            <input type="text" placeholder="Chercher une adresse de livraison..." class="address-input">
+            <div class="map-container">
+                <!-- مكان الخريطة التفاعلية -->
+            </div>
+        </section>
+
+        <!-- البطاقة السفلية للتأكيد -->
+        <section class="bottom-sheet">
+            <div class="order-info">
+                <h3>Colis express Annaba → Bouchegouf</h3>
+                <p>Livraison estimée : 1-5 min</p>
+                <div class="route-details">
+                    <span>Départ: Annaba</span>
+                    <span>Arrivée: Bouchegouf</span>
+                </div>
+            </div>
+            <button class="confirm-btn">CONFIRMER LA COMMANDE</button>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
