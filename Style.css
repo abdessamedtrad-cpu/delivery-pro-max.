@@ -1,0 +1,80 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.top-bar {
+    background-color: #cc0000;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.service-card img {
+    max-width: 50px;
+    margin-bottom: 10px;
+}
+
+.map-section {
+    padding: 20px;
+}
+
+.map-section input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.map-container {
+    height: 200px;
+    background: #e9ecef;
+    border-radius: 8px;
+}
+
+.bottom-sheet {
+    background: white;
+    padding: 20px;
+    border-top: 2px solid #eee;
+}
+
+.route-details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.confirm-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #cc0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
